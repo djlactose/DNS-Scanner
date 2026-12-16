@@ -640,6 +640,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   right: 4px;
   top: 50%;
   transform: translateY(-50%);
+  /* Reset width/margin so container rules like `.auth-card button
+     { width: 100%; margin-top: 8px }` don't stretch the toggle across the
+     whole input and cover the field. */
+  width: auto;
+  margin: 0;
   background: none;
   border: 0;
   padding: 4px 8px;
